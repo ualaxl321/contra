@@ -7,145 +7,153 @@ PRÁCTICAS DE ARSO
 
 **ÍNDICE**
 
-[**1\. Redes	4**](#redes)
+[**1\. Meter un proyecto nuevo y compartirlo al profesor	4**](#meter-un-proyecto-nuevo-y-compartirlo-al-profesor)
 
-[**2\. Router	4**](#router)
+[**2\. Redes	4**](#redes)
 
-[**3\. Firewall	5**](#firewall)
+[**3\. Router	4**](#router)
 
-[**4\. Instancias	5**](#instancias)
+[**4\. Firewall	5**](#firewall)
 
-[**5\. Cambiar usuario Windows y establecer contraseña	7**](#cambiar-usuario-windows-y-establecer-contraseña)
+[**5\. Instancias	5**](#instancias)
 
-[**6\. Par de claves ssh	7**](#par-de-claves-ssh)
+[**6\. Cambiar usuario Windows y establecer contraseña	7**](#cambiar-usuario-windows-y-establecer-contraseña)
 
-[**7\. Usuario linux con home	8**](#usuario-linux-con-home)
+[**7\. Par de claves ssh	7**](#par-de-claves-ssh)
 
-[**8\. Shellinabox	9**](#shellinabox)
+[**8\. Usuario linux con home	8**](#usuario-linux-con-home)
 
-[**9\. Imágenes	9**](#imágenes)
+[**9\. Shellinabox	9**](#shellinabox)
 
-[**10\. Instalación apache, mysql y php	10**](#instalación-apache,-mysql-y-php)
+[**10\. Imágenes	9**](#imágenes)
 
-[**11\. Añadir disco a MV	11**](#añadir-disco-a-mv)
+[**11\. Instalación apache, mysql y php	10**](#instalación-apache,-mysql-y-php)
 
-[**12\. RAID 5	12**](#raid-5)
+[**12\. Añadir disco a MV	11**](#añadir-disco-a-mv)
 
-[**13\. Usuarios, grupos, directorios y permisos	13**](#usuarios,-grupos,-directorios-y-permisos)
+[**13\. RAID 5	12**](#raid-5)
 
-[**14\. Cuotas	14**](#cuotas)
+[**14\. Usuarios, grupos, directorios y permisos	13**](#usuarios,-grupos,-directorios-y-permisos)
 
-[**15\. Añadir 2 discos de 10 GB cada uno que servirán de copia de seguridad	15**](#añadir-2-discos-de-10-gb-cada-uno-que-servirán-de-copia-de-seguridad)
+[**15\. Cuotas	14**](#cuotas)
 
-[**16\. Uso de crontab para copias de seguridad	15**](#uso-de-crontab-para-copias-de-seguridad)
+[**16\. Añadir 2 discos de 10 GB cada uno que servirán de copia de seguridad	15**](#añadir-2-discos-de-10-gb-cada-uno-que-servirán-de-copia-de-seguridad)
 
-[**17\. Uso de task manager	15**](#uso-de-task-manager)
+[**17\. Uso de crontab para copias de seguridad	15**](#uso-de-crontab-para-copias-de-seguridad)
 
-[**18\. Uso de scp para enviar archivos	15**](#uso-de-scp-para-enviar-archivos)
+[**18\. Uso de task manager	15**](#uso-de-task-manager)
 
-[**19\. Instalar VPN WireGuard, configurar servidor, configurar firewall	16**](#instalar-vpn-wireguard,-configurar-servidor,-configurar-firewall)
+[**19\. Uso de scp para enviar archivos	15**](#uso-de-scp-para-enviar-archivos)
 
-[**20\. Configurar cliente WireGuard	17**](#configurar-cliente-wireguard)
+[**20\. Instalar VPN WireGuard, configurar servidor, configurar firewall	16**](#instalar-vpn-wireguard,-configurar-servidor,-configurar-firewall)
 
-[**21\. Levantar servicio WireGuard en servidor	17**](#levantar-servicio-wireguard-en-servidor)
+[**21\. Configurar cliente WireGuard	17**](#configurar-cliente-wireguard)
 
-[**22\. Comprobaciones del tunel	18**](#comprobaciones-del-tunel)
+[**22\. Levantar servicio WireGuard en servidor	17**](#levantar-servicio-wireguard-en-servidor)
 
-[**23\. Intercambio de discos	18**](#intercambio-de-discos)
+[**23\. Comprobaciones del tunel	18**](#comprobaciones-del-tunel)
 
-[**24\. MV Mikrotikk	21**](#mv-mikrotikk)
+[**24\. Intercambio de discos	18**](#intercambio-de-discos)
 
-[**25\. Reducir MTU a interfaz Mikrotik	22**](#reducir-mtu-a-interfaz-mikrotik)
+[**25\. MV Mikrotikk	21**](#mv-mikrotikk)
 
-[**26\. Configurar interfaz de red en mikrotik	22**](#configurar-interfaz-de-red-en-mikrotik)
+[**26\. Reducir MTU a interfaz Mikrotik	22**](#reducir-mtu-a-interfaz-mikrotik)
 
-[**27\. Crear ruta en mikrotik para dar salida a paquetes a Internet.	22**](#crear-ruta-en-mikrotik-para-dar-salida-a-paquetes-a-internet.)
+[**27\. Configurar interfaz de red en mikrotik	22**](#configurar-interfaz-de-red-en-mikrotik)
 
-[**28\. Regla Masquerade Mikrotik	22**](#regla-masquerade-mikrotik)
+[**28\. Crear ruta en mikrotik para dar salida a paquetes a Internet.	22**](#crear-ruta-en-mikrotik-para-dar-salida-a-paquetes-a-internet.)
 
-[**29\. Desactivar Antispoofing Mikrotik	22**](#desactivar-antispoofing-mikrotik)
+[**29\. Regla Masquerade Mikrotik	22**](#regla-masquerade-mikrotik)
 
-[**30\. Acceder mikrotik por otro puerto (3389 por ejemplo) distinto del 80	23**](#acceder-mikrotik-por-otro-puerto-\(3389-por-ejemplo\)-distinto-del-80)
+[**30\. Desactivar Antispoofing Mikrotik	22**](#desactivar-antispoofing-mikrotik)
 
-[**31\. Acceder al entorno web de un servidor a través de mikrotik	23**](#acceder-al-entorno-web-de-un-servidor-a-través-de-mikrotik)
+[**31\. Acceder mikrotik por otro puerto (3389 por ejemplo) distinto del 80	23**](#acceder-mikrotik-por-otro-puerto-\(3389-por-ejemplo\)-distinto-del-80)
 
-[**32\. Acceder al entorno web via https de un servidor a través de mikrotik	23**](#acceder-al-entorno-web-via-https-de-un-servidor-a-través-de-mikrotik)
+[**32\. Acceder al entorno web de un servidor a través de mikrotik	23**](#acceder-al-entorno-web-de-un-servidor-a-través-de-mikrotik)
 
-[**33\. Revisar reglas de seguridad definidas en un proyecto gcloud	24**](#revisar-reglas-de-seguridad-definidas-en-un-proyecto-gcloud)
+[**33\. Acceder al entorno web via https de un servidor a través de mikrotik	23**](#acceder-al-entorno-web-via-https-de-un-servidor-a-través-de-mikrotik)
 
-[**34\. Analizar puertos TCP y UDP abiertos en otras mvs	24**](#analizar-puertos-tcp-y-udp-abiertos-en-otras-mvs)
+[**34\. Revisar reglas de seguridad definidas en un proyecto gcloud	24**](#revisar-reglas-de-seguridad-definidas-en-un-proyecto-gcloud)
 
-[**35\. Permitir conexión por ssh a un equipo concreto	24**](#permitir-conexión-por-ssh-a-un-equipo-concreto)
+[**35\. Analizar puertos TCP y UDP abiertos en otras mvs	24**](#analizar-puertos-tcp-y-udp-abiertos-en-otras-mvs)
 
-[**36\. Permitir conexión ssh a un equipo concreto pasando por Mikrotik	24**](#permitir-conexión-ssh-a-un-equipo-concreto-pasando-por-mikrotik)
+[**36\. Permitir conexión por ssh a un equipo concreto	24**](#permitir-conexión-por-ssh-a-un-equipo-concreto)
 
-[**37\. Acceder a ese mismo equipo via ssh desde Mikrotik	24**](#acceder-a-ese-mismo-equipo-via-ssh-desde-mikrotik)
+[**37\. Permitir conexión ssh a un equipo concreto pasando por Mikrotik	24**](#permitir-conexión-ssh-a-un-equipo-concreto-pasando-por-mikrotik)
 
-[**38\. Añadir una red más a una MV	25**](#añadir-una-red-más-a-una-mv)
+[**38\. Acceder a ese mismo equipo via ssh desde Mikrotik	24**](#acceder-a-ese-mismo-equipo-via-ssh-desde-mikrotik)
 
-[**39\. Establecer límite de vídeos de youtube en MV mikrotik para un windows	26**](#establecer-límite-de-vídeos-de-youtube-en-mv-mikrotik-para-un-windows)
+[**39\. Añadir una red más a una MV	25**](#añadir-una-red-más-a-una-mv)
 
-[**40\. Mostrar gráfica del tráfico de datos que circula en esa interfaz limitada	26**](#mostrar-gráfica-del-tráfico-de-datos-que-circula-en-esa-interfaz-limitada)
+[**40\. Establecer límite de vídeos de youtube en MV mikrotik para un windows	26**](#establecer-límite-de-vídeos-de-youtube-en-mv-mikrotik-para-un-windows)
 
-[**41\. Crear DMZ (Zona desmilitarizada)	27**](#crear-dmz-\(zona-desmilitarizada\))
+[**41\. Mostrar gráfica del tráfico de datos que circula en esa interfaz limitada	26**](#mostrar-gráfica-del-tráfico-de-datos-que-circula-en-esa-interfaz-limitada)
 
-[**42\. Configurar SSL (Certificados) en linux (Debian)	27**](#configurar-ssl-\(certificados\)-en-linux-\(debian\))
+[**42\. Crear DMZ (Zona desmilitarizada)	27**](#crear-dmz-\(zona-desmilitarizada\))
 
-[**43\. Crear plantilla de instancia a partir de un disco de arranque	28**](#crear-plantilla-de-instancia-a-partir-de-un-disco-de-arranque)
+[**43\. Configurar SSL (Certificados) en linux (Debian)	27**](#configurar-ssl-\(certificados\)-en-linux-\(debian\))
 
-[**44\. Crear cluster de MVs (grupo de instancias)	28**](#crear-cluster-de-mvs-\(grupo-de-instancias\))
+[**44\. Crear plantilla de instancia a partir de un disco de arranque	28**](#crear-plantilla-de-instancia-a-partir-de-un-disco-de-arranque)
 
-[**45\. Crear balanceador de carga para repartir peticiones en mvs del cluster	29**](#crear-balanceador-de-carga-para-repartir-peticiones-en-mvs-del-cluster)
+[**45\. Crear cluster de MVs (grupo de instancias)	28**](#crear-cluster-de-mvs-\(grupo-de-instancias\))
 
-[**46\. Crear una prueba de carga para el cluster	30**](#crear-una-prueba-de-carga-para-el-cluster)
+[**46\. Crear balanceador de carga para repartir peticiones en mvs del cluster	29**](#crear-balanceador-de-carga-para-repartir-peticiones-en-mvs-del-cluster)
 
-[**47\. Docker en ubuntu	30**](#docker-en-ubuntu)
+[**47\. Crear una prueba de carga para el cluster	30**](#crear-una-prueba-de-carga-para-el-cluster)
 
-[**48\. Terraform en docker	32**](#terraform-en-docker)
+[**48\. Docker en ubuntu	30**](#docker-en-ubuntu)
 
-[**49\. Configurar un nodo de Terraform para acceder con plugin SSHFS	36**](#configurar-un-nodo-de-terraform-para-acceder-con-plugin-sshfs)
+[**49\. Terraform en docker	32**](#terraform-en-docker)
 
-[**50\. Ejecutar en el mismo nodo un contenedor a partir de una imagen nginx	36**](#ejecutar-en-el-mismo-nodo-un-contenedor-a-partir-de-una-imagen-nginx)
+[**50\. Configurar un nodo de Terraform para acceder con plugin SSHFS	36**](#configurar-un-nodo-de-terraform-para-acceder-con-plugin-sshfs)
 
-[**51\. Configurar el Docker Swarm en el cluster	37**](#configurar-el-docker-swarm-en-el-cluster)
+[**51\. Ejecutar en el mismo nodo un contenedor a partir de una imagen nginx	36**](#ejecutar-en-el-mismo-nodo-un-contenedor-a-partir-de-una-imagen-nginx)
 
-[**52\. Ejecutar un contenedor con 5 réplicas	37**](#ejecutar-un-contenedor-con-5-réplicas)
+[**52\. Configurar el Docker Swarm en el cluster	37**](#configurar-el-docker-swarm-en-el-cluster)
 
-[**53\. Crear webs en subdominios diferentes	38**](#crear-webs-en-subdominios-diferentes)
+[**53\. Ejecutar un contenedor con 5 réplicas	37**](#ejecutar-un-contenedor-con-5-réplicas)
 
-[**54\. Tener réplicas de la web en otros nodos.	40**](#tener-réplicas-de-la-web-en-otros-nodos.)
+[**54\. Crear webs en subdominios diferentes	38**](#crear-webs-en-subdominios-diferentes)
 
-[**55\. Crear un repositorio en gcloud llamado helloapp-LOGIN	44**](#crear-un-repositorio-en-gcloud-llamado-helloapp-login)
+[**55\. Tener réplicas de la web en otros nodos.	40**](#tener-réplicas-de-la-web-en-otros-nodos.)
 
-[**56\. Descargar una aplicación de ejemplo para subirla al repositorio	44**](#descargar-una-aplicación-de-ejemplo-para-subirla-al-repositorio)
+[**56\. Crear un repositorio en gcloud llamado helloapp-LOGIN	44**](#crear-un-repositorio-en-gcloud-llamado-helloapp-login)
 
-[**57\. Desplegar un servicio en la plataforma serverrless de contenedores.	45**](#desplegar-un-servicio-en-la-plataforma-serverrless-de-contenedores.)
+[**57\. Descargar una aplicación de ejemplo para subirla al repositorio	44**](#descargar-una-aplicación-de-ejemplo-para-subirla-al-repositorio)
 
-[**58\. Personalizar imagen Nginx, subirla al repositorio y desplegarlo en nube	45**](#personalizar-imagen-nginx,-subirla-al-repositorio-y-desplegarlo-en-nube)
+[**58\. Desplegar un servicio en la plataforma serverrless de contenedores.	45**](#desplegar-un-servicio-en-la-plataforma-serverrless-de-contenedores.)
 
-[**59\. Desplegar aplicación contenerizada de Mosquitto	46**](#desplegar-aplicación-contenerizada-de-mosquitto)
+[**59\. Personalizar imagen Nginx, subirla al repositorio y desplegarlo en nube	45**](#personalizar-imagen-nginx,-subirla-al-repositorio-y-desplegarlo-en-nube)
 
-[**60\. Crear cluster de kubernetes con 3 nodos	47**](#crear-cluster-de-kubernetes-con-3-nodos)
+[**60\. Desplegar aplicación contenerizada de Mosquitto	46**](#desplegar-aplicación-contenerizada-de-mosquitto)
 
-[**61\. Desplegar servicio Nginx en cluster de kubernetes, puerto 80 con balanceador	47**](#desplegar-servicio-nginx-en-cluster-de-kubernetes,-puerto-80-con-balanceador)
+[**61\. Crear cluster de kubernetes con 3 nodos	47**](#crear-cluster-de-kubernetes-con-3-nodos)
 
-[**62\. Escalar a 10 réplicas número de pods entre los 3 nodos	47**](#escalar-a-10-réplicas-número-de-pods-entre-los-3-nodos)
+[**62\. Desplegar servicio Nginx en cluster de kubernetes, puerto 80 con balanceador	47**](#desplegar-servicio-nginx-en-cluster-de-kubernetes,-puerto-80-con-balanceador)
 
-[**63\. Ejecutar una aplicación de votación con microservicios y desplegarla	48**](#ejecutar-una-aplicación-de-votación-con-microservicios-y-desplegarla)
+[**63\. Escalar a 10 réplicas número de pods entre los 3 nodos	47**](#escalar-a-10-réplicas-número-de-pods-entre-los-3-nodos)
 
-[**64\. Ejecutar una aplicación de calcetines con microservicios que usan DBs.	49**](#ejecutar-una-aplicación-de-calcetines-con-microservicios-que-usan-dbs.)
+[**64\. Ejecutar una aplicación de votación con microservicios y desplegarla	48**](#ejecutar-una-aplicación-de-votación-con-microservicios-y-desplegarla)
 
-[**65\. Ejecutar una aplicación de Boutique con microservicios que usan DBs.	49**](#ejecutar-una-aplicación-de-boutique-con-microservicios-que-usan-dbs.)
+[**65\. Ejecutar una aplicación de calcetines con microservicios que usan DBs.	49**](#ejecutar-una-aplicación-de-calcetines-con-microservicios-que-usan-dbs.)
+
+[**66\. Ejecutar una aplicación de Boutique con microservicios que usan DBs.	49**](#ejecutar-una-aplicación-de-boutique-con-microservicios-que-usan-dbs.)
 
 [**NOTAS	50**](#notas)
 
-1. # **Redes** {#redes}
+1. # **Meter un proyecto nuevo y compartirlo al profesor** {#meter-un-proyecto-nuevo-y-compartirlo-al-profesor}
+
+   Ponemos la cuenta de facturación de la UAL. Facturación → Administrar cuenta de facturación → Seleccionamos Cuenta de facturación para educación → Establecer cuenta de Facturación  
+     
+   Parte superior izquierda de gcloud, le damos a donde suele estar el ID → Nuevo Proyecto → Ponemos nombre, cuenta de factorganización ual.es y ubicación en ual.es  
+     
+   Permitimos acceso a un nuevo usuario, para ello: IAM y Administración → IAM → Pestaña Permitir → Otorgar acceso → Principales nuevas: jsanjuan@ual.es → Rol: Propietario
+
+2. # **Redes** {#redes}
 
    Red privada, denominada *net-login*, con la subred denominada *subnet-login* en el rango de red 10.0.0.0/24
 
    **Paso PREVIO: Habilitar Compute Engine Api**
-
-   
 
    **Crear la red y la subred**
 
@@ -159,7 +167,7 @@ PRÁCTICAS DE ARSO
    * **Rango de direcciones IP de la pila:** 10.0.0.0/24  
      Crear
 
-2. # **Router** {#router}
+3. # **Router** {#router}
 
    Crear un router denominado *login-router*, que permita interconectar la red privada con la red pública.  
      
@@ -179,7 +187,7 @@ PRÁCTICAS DE ARSO
 
    
 
-3. # **Firewall** {#firewall}
+4. # **Firewall** {#firewall}
 
    Crear un grupo de seguridad (FIREWALL) denominado acceso-escritorio-remoto-login, en el que únicamente se habilite el puerto de acceso remoto de Windows (3389) y se permitan las reglas de tráfico saliente para IPv4 e IPv6.  
      
@@ -211,7 +219,7 @@ PRÁCTICAS DE ARSO
 
   Haz clic en **Crear**.
 
-4. # **Instancias** {#instancias}
+5. # **Instancias** {#instancias}
 
    Crear una MV Ubuntu  
      
@@ -270,13 +278,13 @@ Crear una MV Windows (versión Server), denominada *mv-wp1-login*, conectada a l
    Usuario: LOGIN  
    Contraseña: La que copiaste
 
-5. # **Cambiar usuario Windows y establecer contraseña** {#cambiar-usuario-windows-y-establecer-contraseña}
+6. # **Cambiar usuario Windows y establecer contraseña** {#cambiar-usuario-windows-y-establecer-contraseña}
 
 Windows \+ R 🡪 lusrmgr.msc 🡪 Cambiamos password a Administrator 🡪 Lim0ne12E
 
 Otra vez click derecho en Administrator 🡪 Properties 🡪 Deshabilitar Account is disabled
 
-6. # **Par de claves ssh** {#par-de-claves-ssh}
+7. # **Par de claves ssh** {#par-de-claves-ssh}
 
    Crear un par de claves denominado *usuario-ubuntu-login.pem* para conectarse vía SSH en una mv linux.
 
@@ -306,7 +314,7 @@ Otra vez click derecho en Administrator 🡪 Properties 🡪 Deshabilitar Accoun
 6. Carpeta ARSO → Open Git Bash here:  
    ssh \-i  usuario-ubuntu-LOGIN.pem@\[TU\_IP\_PUBLICA\_DE\_GOOGLE\]
 
-7. # **Usuario linux con home** {#usuario-linux-con-home}
+8. # **Usuario linux con home** {#usuario-linux-con-home}
 
 **Conexión por ssh**
 
@@ -348,7 +356,7 @@ ssh \-i gerente.pem gerente@\[TU\_IP\_PUBLICA\_DE\_GOOGLE\]
 **Verificación final**  
 ssh ubuntu@ip \--\> Debe quedarse congelado porque no hay acceso. Timeout. 
 
-8. # **Shellinabox** {#shellinabox}
+9. # **Shellinabox** {#shellinabox}
 
    * s**udo apt install shellinabox** (Se instala en el puerto 4200 por defecto)   
      EN EXAMEN 2 OPCIONES **(Ambas necesitan regla de firewall allow-X):**  
@@ -360,7 +368,7 @@ ssh ubuntu@ip \--\> Debe quedarse congelado porque no hay acceso. Timeout.
    * Como solo debemos entrar por puerto 80, quitamos regla de firewall allow-ssh en MV y se queda solo allow-http.  
    * Nos vamos al navegador 🡪 http\://IP\_Externa 🡪 Pegar ip en http 🡪 login Ubuntu 🡪 Terminal por web 🡪 OK
 
-9. # **Imágenes** {#imágenes}
+10. # **Imágenes** {#imágenes}
 
 **Crear una imagen a partir de una MV.**
 
@@ -382,7 +390,7 @@ ssh ubuntu@ip \--\> Debe quedarse congelado porque no hay acceso. Timeout.
 
 	PD: La imagen no es visible públicamente, solo localmente.
 
-10. # **Instalación apache, mysql y php** {#instalación-apache,-mysql-y-php}
+11. # **Instalación apache, mysql y php** {#instalación-apache,-mysql-y-php}
 
     **APACHE**
 
@@ -415,7 +423,7 @@ ssh ubuntu@ip \--\> Debe quedarse congelado porque no hay acceso. Timeout.
 
     	\<?php phpinfo();?\>   🡪 crtl \+ x 
 
-11. # **Añadir disco a MV** {#añadir-disco-a-mv}
+12. # **Añadir disco a MV** {#añadir-disco-a-mv}
 
 **Crear un disco persistente de 20GB vinculado a una MV**
 
@@ -456,7 +464,7 @@ lsbbk 🡪 sale disco montado sdb 20Gb (A veces Google lo cambia)
 GCLOUD 🡪 Discos, volumen de 20 🡪 editar 🡪 40gb  
 NOTA: No podemos redimensionar reduciendo, solo aumentando.
 
-12. # **RAID 5** {#raid-5}
+13. # **RAID 5** {#raid-5}
 
 RAID 5 requiere de 3 espejos. RAID 10 requiere de 4 espejos
 
@@ -556,7 +564,7 @@ ls \-l /mnt/disks/mnt\_dir/mysql/ 🡪 Debe verse la BD
 
 ls \-l /var/lib/mysql/ 🡪 Debe verse la BD
 
-13. # **Usuarios, grupos, directorios y permisos** {#usuarios,-grupos,-directorios-y-permisos}
+14. # **Usuarios, grupos, directorios y permisos** {#usuarios,-grupos,-directorios-y-permisos}
 
     Crear grupos *estudiantes* y *profesores*. Y crear los directorios /opt/privado y /opt/publico, asignando permisos de lectura y escritura para los usuarios del grupo *profesores*, mientras que los demás usuarios no pueden acceder al directorio *privado* pero sí al directorio *publico*.
 
@@ -575,7 +583,7 @@ ls \-l /var/lib/mysql/ 🡪 Debe verse la BD
     sudo chown root:profesores /opt/publico  
     sudo chmod 775 /opt/publico 🡪 Ubuntu y profesores tienen acceso total, pero estudiantes leer y ejecutar.
 
-14. # **Cuotas** {#cuotas}
+15. # **Cuotas** {#cuotas}
 
 Si caen cuotas en examen, se necesita hacer los pasos del anterior ejercicio(Haber creado usuarios / grupos correspondientes) y los pasos en naranja. Si no dice nada, se crea un usuario cualquiera⚠️
 
@@ -612,7 +620,7 @@ sudo repquota \-g / → Otra forma de comprobar esos valores en estudiantes
 sudo quota \-s \-g estudiantes  → Otra forma más de comprobarlo en quota y limit  
 sudo quota \-u estudiante-A
 
-15. # **Añadir 2 discos de 10 GB cada uno que servirán de copia de seguridad** {#añadir-2-discos-de-10-gb-cada-uno-que-servirán-de-copia-de-seguridad}
+16. # **Añadir 2 discos de 10 GB cada uno que servirán de copia de seguridad** {#añadir-2-discos-de-10-gb-cada-uno-que-servirán-de-copia-de-seguridad}
 
 Edito máquina en Google 🡪 Agregar disco nuevo → vol-csX-login (Para cs1 y cs2 en zona única) → Persistente de 10GB  
 lsblk 🡪 Salen los nuevos  
@@ -637,7 +645,7 @@ sudo timedatectl set-timezone Europe/Madrid
 timedatectl  
 date
 
-16. # **Uso de crontab para copias de seguridad** {#uso-de-crontab-para-copias-de-seguridad}
+17. # **Uso de crontab para copias de seguridad** {#uso-de-crontab-para-copias-de-seguridad}
 
 sudo nano copia\_seguridad.sh  
 sudo chmod \+x copia\_seguridad.sh  
@@ -645,20 +653,20 @@ sudo crontab \-e 🡪 1
 	0 1 \* \* \* /home/ubuntu/copia\_seguridad.sh  → Se ejecuta la copia a la 1:00  
 	0 22 \* \* \* /sbin/shutdown \-h now  → Se ejecuta shutdown \-h now a las 22:00.
 
-17. # **Uso de task manager** {#uso-de-task-manager}
+18. # **Uso de task manager** {#uso-de-task-manager}
 
     Windows \--\> Task programer \--\> Create task \--\> diariamente 23:59 
 
     Acción \--\> Iniciar programa \--\> Shutdown
 
-18. # **Uso de scp para enviar archivos** {#uso-de-scp-para-enviar-archivos}
+19. # **Uso de scp para enviar archivos** {#uso-de-scp-para-enviar-archivos}
 
 A través de gitbash:  
 scp ARCHIVO.extension USUARIO@IP\_EXTERNA;/RUTA\_MV
 
 Debe salir 100%
 
-19. # **Instalar VPN WireGuard, configurar servidor, configurar firewall** {#instalar-vpn-wireguard,-configurar-servidor,-configurar-firewall}
+20. # **Instalar VPN WireGuard, configurar servidor, configurar firewall** {#instalar-vpn-wireguard,-configurar-servidor,-configurar-firewall}
 
 sudo apt install wireguard \-y  
 sudo \-i 🡪 como root
@@ -695,7 +703,7 @@ echo "net.ipv4.ip\_forward=1" \| sudo tee \-a /etc/sysctl.conf 🡪 Se hace pers
 
 sudo sysctl \-p 🡪 Aparece configurado
 
-20. # **Configurar cliente WireGuard** {#configurar-cliente-wireguard}
+21. # **Configurar cliente WireGuard** {#configurar-cliente-wireguard}
 
 Instalar WireGuard en Windows. 
 
@@ -720,7 +728,7 @@ sudo nano/etc/wireguard/wg0.conf 🡪 Añadimos apartado PEER al final del todo:
 PublicKey \= 0g210AWC4ocowz+sS0/i3BIN8JP4UrYx7ep7kl76uAs=  
 AllowedIPs \= 10.0.0.2/32
 
-21. # **Levantar servicio WireGuard en servidor** {#levantar-servicio-wireguard-en-servidor}
+22. # **Levantar servicio WireGuard en servidor** {#levantar-servicio-wireguard-en-servidor}
 
     sudo systemctl enable wg-quick@wg0  
     sudo systemctl start wg-quick@wg0  
@@ -728,7 +736,7 @@ AllowedIPs \= 10.0.0.2/32
 
     sudo wg show
 
-22. # **Comprobaciones del tunel** {#comprobaciones-del-tunel}
+23. # **Comprobaciones del tunel** {#comprobaciones-del-tunel}
 
 Abrimos wireguard en pc y se nos cierra ssh. Ahora nos conectamos de nuevo por ssh.  
 sudo \- i → Me conecto como root  
@@ -745,7 +753,7 @@ Ping 🡪 FUNCIONA
 
 Probar tracert con tunel y sin tunel a esa IP interna de la MV
 
-23. # **Intercambio de discos** {#intercambio-de-discos}
+24. # **Intercambio de discos** {#intercambio-de-discos}
 
 **Caso práctico:** Supongamos que nuestra máquina se detiene simulando mal funcionamiento. De aquí nace una nueva máquina ubuntu con recursos mínimos y ssh por contraseña. Esta máquina debe hacer las mismas funciones que la principal. Además, la principal debe tener 3 volúmenes
 
@@ -842,7 +850,7 @@ Apagamos mv principal 🡪 Desconecto cs1 y se lo meto a la secundaria
 Al encender principal 🡪 Aparece raid  
 Al encender secundaria 🡪 Aparece copias mías y del compañero
 
-24. # **MV Mikrotikk** {#mv-mikrotikk}
+25. # **MV Mikrotikk** {#mv-mikrotikk}
 
 Mikrotic download \--\> chr \--\> stable \--\> Raw disk \--\> Descomprimir
 
@@ -877,7 +885,7 @@ Una vez creada la MV, abrimos gitbash → ssh admin@IP\_Externa → Fingerprint 
 
 Nos vamos a web http\://IP\_EXTERNA y entramos al router con Login admin y la contraseña que hemos puesto
 
-25. # **Reducir MTU a interfaz Mikrotik** {#reducir-mtu-a-interfaz-mikrotik}
+26. # **Reducir MTU a interfaz Mikrotik** {#reducir-mtu-a-interfaz-mikrotik}
 
 1. VÍA SSH admin@ip  
    interface print → Muestra interfaces y su MTU  
@@ -886,7 +894,7 @@ Nos vamos a web http\://IP\_EXTERNA y entramos al router con Login admin y la co
 2. VÍA WEB http\://IP  
    IP 🡪 Interfaces 🡪 Interface
 
-26. # **Configurar interfaz de red en mikrotik** {#configurar-interfaz-de-red-en-mikrotik}
+27. # **Configurar interfaz de red en mikrotik** {#configurar-interfaz-de-red-en-mikrotik}
 
     IP → IP Adresses → Rellenamos campos  
     Address: Interfaz de salida de la MV mikrotik en la red X → IP/32  
@@ -895,18 +903,18 @@ Nos vamos a web http\://IP\_EXTERNA y entramos al router con Login admin y la co
 
     En Routes debería generarse una ruta DAC (Dynamic Active Connected)
 
-27. # **Crear ruta en mikrotik para dar salida a paquetes a Internet.** {#crear-ruta-en-mikrotik-para-dar-salida-a-paquetes-a-internet.}
+28. # **Crear ruta en mikrotik para dar salida a paquetes a Internet.** {#crear-ruta-en-mikrotik-para-dar-salida-a-paquetes-a-internet.}
 
     Para añadirla en Routes → new → Dst. Address ponemos la red X/24 → Gateway: La ip por donde quiero que vayan los paquetes, no la interfaz de salida del router.
 
 En Routes debería generarse una ruta AS (Active Static)
 
-28. # **Regla Masquerade Mikrotik** {#regla-masquerade-mikrotik}
+29. # **Regla Masquerade Mikrotik** {#regla-masquerade-mikrotik}
 
 Para permitir el tráfico saliente en la interfaz conectada a la red pública.  
 		IP 🡪 Firewall 🡪 Nat 🡪 Nuevo 🡪 Out. Interface: etherX → Action: masquerade
 
-29. # **Desactivar Antispoofing Mikrotik** {#desactivar-antispoofing-mikrotik}
+30. # **Desactivar Antispoofing Mikrotik** {#desactivar-antispoofing-mikrotik}
 
     Para permitir el tráfico proveniente de sus interfaces, nos vamos a Terminal en la parte superior derecha y escribimos:    /interface ethernet set etherX arp=enabled
 
@@ -916,7 +924,7 @@ Para permitir el tráfico saliente en la interfaz conectada a la red pública.
 
     Crea también la ruta para reenviar paquetes entre redes, con rango la red interna, prioridad 900, y siguiente salto la IP de Mikrotik en esa red externa.
 
-30. # **Acceder mikrotik por otro puerto (3389 por ejemplo) distinto del 80** {#acceder-mikrotik-por-otro-puerto-(3389-por-ejemplo)-distinto-del-80}
+31. # **Acceder mikrotik por otro puerto (3389 por ejemplo) distinto del 80** {#acceder-mikrotik-por-otro-puerto-(3389-por-ejemplo)-distinto-del-80}
 
     En firewall de glcloud debemos crear previamente la regla http y asignarla a la MV.
 
@@ -926,7 +934,7 @@ Para permitir el tráfico saliente en la interfaz conectada a la red pública.
 
     Accedo a http\://IP\_Externa:3389 → Sale el router mikrotik
 
-31. # **Acceder al entorno web de un servidor a través de mikrotik** {#acceder-al-entorno-web-de-un-servidor-a-través-de-mikrotik}
+32. # **Acceder al entorno web de un servidor a través de mikrotik** {#acceder-al-entorno-web-de-un-servidor-a-través-de-mikrotik}
 
     Tenemos un servidor-LOGIN en red interna con apache instalado. Se nos pide que accedamos por puerto 80\. Esto se hace dentro de Mikrotik:
 
@@ -936,7 +944,7 @@ Para permitir el tráfico saliente en la interfaz conectada a la red pública.
 
     Recuerda que el servidor, previamente tuvo IP externa efímera para instalar apache2 sin problema, le pusimos la pegatina que permite puerto 80 y después hicimos el segundo párrafo del ejercicio 28\. Tras ello, eliminamos esa pegatina de la mv y creamos la pegatina nueva en la red interna con rango 0.0.0.0/0.
 
-32. # **Acceder al entorno web via https de un servidor a través de mikrotik** {#acceder-al-entorno-web-via-https-de-un-servidor-a-través-de-mikrotik}
+33. # **Acceder al entorno web via https de un servidor a través de mikrotik** {#acceder-al-entorno-web-via-https-de-un-servidor-a-través-de-mikrotik}
 
     Para HTTPS, certificados y gnupg que necesita Google:  
     sudo apt install \-y apt-transport-https ca-certificates gnupg
@@ -958,7 +966,7 @@ Para permitir el tráfico saliente en la interfaz conectada a la red pública.
 
     
 
-33. # **Revisar reglas de seguridad definidas en un proyecto gcloud** {#revisar-reglas-de-seguridad-definidas-en-un-proyecto-gcloud}
+34. # **Revisar reglas de seguridad definidas en un proyecto gcloud** {#revisar-reglas-de-seguridad-definidas-en-un-proyecto-gcloud}
 
     gcloud projects list
 
@@ -966,12 +974,12 @@ Para permitir el tráfico saliente en la interfaz conectada a la red pública.
 
     gcloud compute firewall-rules list
 
-34. # **Analizar puertos TCP y UDP abiertos en otras mvs** {#analizar-puertos-tcp-y-udp-abiertos-en-otras-mvs}
+35. # **Analizar puertos TCP y UDP abiertos en otras mvs** {#analizar-puertos-tcp-y-udp-abiertos-en-otras-mvs}
 
     sudo nmap \-sT IP  
     sudo nmap \-sU IP
 
-35. # **Permitir conexión por ssh a un equipo concreto** {#permitir-conexión-por-ssh-a-un-equipo-concreto}
+36. # **Permitir conexión por ssh a un equipo concreto** {#permitir-conexión-por-ssh-a-un-equipo-concreto}
 
 Whoismyip en google 🡪 Para ver mi ip, cambia dependiendo de la red (Eduroam, casa, etc)
 
@@ -984,7 +992,7 @@ Enciendo Mikrotik, me conecto a cliente por ssh 🡪 FALLA, no es de Google la i
 Me conecto a cliente por gitbash admin@IP 🡪 Funciona  
 Why? 🡪 Google 🡪 Entra a servidor Google de esa máquina, no entra desde mi ip y falla. Desde mi PC funciona porque le he permitido mi IP.
 
-36. # **Permitir conexión ssh a un equipo concreto pasando por Mikrotik** {#permitir-conexión-ssh-a-un-equipo-concreto-pasando-por-mikrotik}
+37. # **Permitir conexión ssh a un equipo concreto pasando por Mikrotik** {#permitir-conexión-ssh-a-un-equipo-concreto-pasando-por-mikrotik}
 
     Crear regla en mikrotik para que abra el paso. IP 🡪 Firewall 🡪 NAT 🡪 new 🡪 Chain: dstnat 🡪 Dst.Port: 22 🡪 Action: dst-nat 🡪 To Addresses: 10.0.0.5 🡪 To Ports: 22 🡪 Action: dst-nat 🡪 To Addresses: IP del equipo al que quiero acceder
 
@@ -992,11 +1000,11 @@ Why? 🡪 Google 🡪 Entra a servidor Google de esa máquina, no entra desde mi
 
     Recibo paquete 🡪 src address 🡪 mi IP (yo pública). Action 🡪 puerto también 22 🡪 IP servidor
 
-37. # **Acceder a ese mismo equipo via ssh desde Mikrotik** {#acceder-a-ese-mismo-equipo-via-ssh-desde-mikrotik}
+38. # **Acceder a ese mismo equipo via ssh desde Mikrotik** {#acceder-a-ese-mismo-equipo-via-ssh-desde-mikrotik}
 
 Mikrotik es un router, no una MV ;-)
 
-38. # **Añadir una red más a una MV** {#añadir-una-red-más-a-una-mv}
+39. # **Añadir una red más a una MV** {#añadir-una-red-más-a-una-mv}
 
 No podemos agregar interfaces, por lo que hay que borrar la mv y volver a empezar.
 
@@ -1020,7 +1028,7 @@ Hecho esto, apagamos MV, borramos imagen, borramos la ruta por defecto de la red
   - ruta en la red nueva, con rango de la net1, prioridad 900 y la IP de la interfaz de mikrotik conectada a esa red nueva  
   - ruta en la red nueva, con rango de la net2, prioridad 900 y la IP de la interfaz de mikrotik conectada a esa red nueva
 
-39. # **Establecer límite de vídeos de youtube en MV mikrotik para un windows** {#establecer-límite-de-vídeos-de-youtube-en-mv-mikrotik-para-un-windows}
+40. # **Establecer límite de vídeos de youtube en MV mikrotik para un windows** {#establecer-límite-de-vídeos-de-youtube-en-mv-mikrotik-para-un-windows}
 
 Creo regla en firewall de gcloud que permita todos en tcp 443 en la red que sale a internet. Esta pegatina se supone que está en Mikrotik
 
@@ -1054,11 +1062,11 @@ Ahora necesitamos las Colas. En el panel izquierdo tenemos Queue 🡪 Queue Tree
 
   IMPORTANTE: PONER VIDEO EN BUCLE 🡪 CLICK DERECHO 🡪 BUCLE 🡪 PARA PASAR EL TEST
 
-40. # **Mostrar gráfica del tráfico de datos que circula en esa interfaz limitada** {#mostrar-gráfica-del-tráfico-de-datos-que-circula-en-esa-interfaz-limitada}
+41. # **Mostrar gráfica del tráfico de datos que circula en esa interfaz limitada** {#mostrar-gráfica-del-tráfico-de-datos-que-circula-en-esa-interfaz-limitada}
 
 Tools 🡪 Torch 🡪 ether3 🡪 Se crea filtro 🡪 Para mostrar la gráfica de datos
 
-41. # **Crear DMZ (Zona desmilitarizada)** {#crear-dmz-(zona-desmilitarizada)}
+42. # **Crear DMZ (Zona desmilitarizada)** {#crear-dmz-(zona-desmilitarizada)}
 
 Caso práctico:
 
@@ -1079,7 +1087,7 @@ Mikrotik 🡪 Firewall 🡪 Filter rules 🡪 New → Creamos varias reglas:
 - Enabled. Comment: Bloquear net2 con mikrotik. Chain: Input.   
   In.Interface: ether2. Action: drop.
 
-42. # **Configurar SSL (Certificados) en linux (Debian)** {#configurar-ssl-(certificados)-en-linux-(debian)}
+43. # **Configurar SSL (Certificados) en linux (Debian)** {#configurar-ssl-(certificados)-en-linux-(debian)}
 
 Recuerda tener instalado apache2 y que con ssl necesitamos marcar http y https en mv.
 
@@ -1097,13 +1105,13 @@ sudo systemctl reload apache2
 sudo apache2ctl configtest  
 Voy al navegador → https\://IP\_EXTERNA
 
-43. # **Crear plantilla de instancia a partir de un disco de arranque** {#crear-plantilla-de-instancia-a-partir-de-un-disco-de-arranque}
+44. # **Crear plantilla de instancia a partir de un disco de arranque** {#crear-plantilla-de-instancia-a-partir-de-un-disco-de-arranque}
 
 Compute Engine → Plantillas de instancia → plantilla-servidorweb-login → E2 micro → Disco de arranque imagen-servidorweb-login → Red marcamos http y https
 
 El disco de arranque nos aparece porque al crear la MV, en donde cambiamos el sistema operativo nos daba la opción de Conservar disco de arranque.
 
-44. # **Crear cluster de MVs (grupo de instancias)** {#crear-cluster-de-mvs-(grupo-de-instancias)}
+45. # **Crear cluster de MVs (grupo de instancias)** {#crear-cluster-de-mvs-(grupo-de-instancias)}
 
 Caso práctico: Crear un clúster (o grupo de instancias) de MVs administrado denominado clusterweb login, con autoescalado limitado a una única zona geográfica, para reducir el número de instancias mínimas por zona, con las siguientes características, dejando el resto con su valor por defecto: 
 
@@ -1120,7 +1128,7 @@ Zona única. → En escalado automático, Modo de escalado automático → Míni
 
 Una vez se cree, deberíamos ver a la IP EXTERNA. Copiamos y pegamos en navegador
 
-45. # **Crear balanceador de carga para repartir peticiones en mvs del cluster** {#crear-balanceador-de-carga-para-repartir-peticiones-en-mvs-del-cluster}
+46. # **Crear balanceador de carga para repartir peticiones en mvs del cluster** {#crear-balanceador-de-carga-para-repartir-peticiones-en-mvs-del-cluster}
 
 Entramos en Balanceo de Cargas y lo creo → Todo siguiente excepto el paso 4 “Generación de balanceadores de cargas” y seleccionamos Balanceador de cargas de aplicaciones cloud
 
@@ -1148,7 +1156,7 @@ Clave privada: Pegamos del bloc de notas la lb.key
 
 Crear → Usar certificado → Listo → Listo → Actualizar
 
-46. # **Crear una prueba de carga para el cluster** {#crear-una-prueba-de-carga-para-el-cluster}
+47. # **Crear una prueba de carga para el cluster** {#crear-una-prueba-de-carga-para-el-cluster}
 
 Nueva instancia → prueba-carga-LOGIN → En mi región → E2 micro → Cambiamos disco de arranque → Imágenes personalizadas → imagen-servidorweb-LOGIN → Sin copias, sin agente → Redes habilito http y https. Asigno IP externa → Crear
 
@@ -1162,7 +1170,7 @@ ab \-n 50000 \-c 1000 http\://\$LB\_IP/
 
 Y dentro del cluster se van creando las mvs. Si se crean más, hay que cambiar métricas de inicialización y de uso del balanceo objetivo HTTP
 
-47. # **Docker en ubuntu** {#docker-en-ubuntu}
+48. # **Docker en ubuntu** {#docker-en-ubuntu}
 
 Abrimos cloudshell y hacemos sudo nano startup.sh  
 \#\!/bin/bash  
@@ -1252,7 +1260,7 @@ sudo mkdir html → cd html → sudo nano index.html → El mensaje que pida el 
 
 cd .. → sudo chmod \+x script-LOGIN.sh → ls (Debe salir en verde)
 
-48. # **Terraform en docker** {#terraform-en-docker}
+49. # **Terraform en docker** {#terraform-en-docker}
 
 Caso práctico: Crear el directorio /home/ubuntu/login/Terraform en la MV docker-login donde se deben crear los ficheros main.tf, providers.tf, variables.tf y outputs.tf que permitan desplegar automáticamente un cluster con tres MVs Linux denom inadas nodo1-login, nodo2-login y nodo3-login, conectadas a la red por defecto de la plataforma cloud, utilizando autenticación del usuario ubuntu por pareja de claves asimétricas denominada usuario-ubuntu-login.pem.
 
@@ -1450,7 +1458,7 @@ NOTA: Docker tarda en instalarse, esperar 5-10min para hacer comprobaciones
 
 exit para salir del nodo y volver a la sesión de docker.
 
-49. # **Configurar un nodo de Terraform para acceder con plugin SSHFS** {#configurar-un-nodo-de-terraform-para-acceder-con-plugin-sshfs}
+50. # **Configurar un nodo de Terraform para acceder con plugin SSHFS** {#configurar-un-nodo-de-terraform-para-acceder-con-plugin-sshfs}
 
 ssh ubuntu@IP\_INTERNA\_DOCKER  ls /home/ubuntu/LOGIN
 
@@ -1472,7 +1480,7 @@ exit
 
 cat /home/ubuntu/LOGIN/prueba-sshfs.txt 
 
-50. # **Ejecutar en el mismo nodo un contenedor a partir de una imagen nginx** {#ejecutar-en-el-mismo-nodo-un-contenedor-a-partir-de-una-imagen-nginx}
+51. # **Ejecutar en el mismo nodo un contenedor a partir de una imagen nginx** {#ejecutar-en-el-mismo-nodo-un-contenedor-a-partir-de-una-imagen-nginx}
 
 ssh \-i usuario-ubuntu-LOGIN.pem ubuntu@IP\_INTERNA
 
@@ -1490,7 +1498,7 @@ curl http\://IP\_INTERNA \_NODO1
 
 Y entro con la externa via web
 
-51. # **Configurar el Docker Swarm en el cluster**  {#configurar-el-docker-swarm-en-el-cluster}
+52. # **Configurar el Docker Swarm en el cluster**  {#configurar-el-docker-swarm-en-el-cluster}
 
 Para que solo exista un único nodo Manager y dos nodos Workers
 
@@ -1514,7 +1522,7 @@ Los puertos de Swarm son 2377, 7946 y 4789
 
 (EN DEFAULT ESTÁN ESOS PUERTOS, EN UNA RED NUEVA NO ESTÁN Y HAY QUE ABRIRLOS)
 
-52. # **Ejecutar un contenedor con 5 réplicas** {#ejecutar-un-contenedor-con-5-réplicas}
+53. # **Ejecutar un contenedor con 5 réplicas** {#ejecutar-un-contenedor-con-5-réplicas}
 
 En el nodo manager → docker stop app-nodo1-LOGIN
 
@@ -1533,7 +1541,7 @@ nginx
 
 curl http\://localhost:8080
 
-53. # **Crear webs en subdominios diferentes** {#crear-webs-en-subdominios-diferentes}
+54. # **Crear webs en subdominios diferentes** {#crear-webs-en-subdominios-diferentes}
 
 Para ello se crea el directorio /home/ubuntu/login/servidorWeb en la MV docker-login y se crea el fichero docker-compose.yml. Posteriormente, se crean dos subdirectorios /home/ubuntu/login/servidorWeb/central y /home/ubuntu/login/servidorWeb/sucursal, respectivamente. Dentro de cada subdirectorio se debe crear un fichero Dockerfile. Finalmente, añade en el fichero /etc/hosts las líneas 127.0.0.1 central.ejemplo.com y 127.0.0.1 sucursal.ejemplo.com. Realiza los cambios necesarios en el fichero docker-compose.yml, de tal forma que al navegar, ejecutando curl http\://central.ejemplo.com y curl http\://sucursal.ejemplo.com se muestren las respectivas páginas de la central y la sucursal.
 
@@ -1647,7 +1655,7 @@ sudo apt install lynx
 lynx \-dump http\://IP\_EXTERNA\_DOCKER\_LOGIN/central  
 lynx \-dump http\://IP\_EXTERNA\_DOCKER\_LOGIN/sucursal
 
-54. # **Tener réplicas de la web en otros nodos.** {#tener-réplicas-de-la-web-en-otros-nodos.}
+55. # **Tener réplicas de la web en otros nodos.** {#tener-réplicas-de-la-web-en-otros-nodos.}
 
 Caso práctico:
 
@@ -1844,7 +1852,7 @@ f) Realiza las modificaciones necesarias en la configuración del cluster para q
 
 Ya lo hicimos antes con: systemctl is-enabled docker
 
-55. # **Crear un repositorio en gcloud llamado helloapp-LOGIN** {#crear-un-repositorio-en-gcloud-llamado-helloapp-login}
+56. # **Crear un repositorio en gcloud llamado helloapp-LOGIN** {#crear-un-repositorio-en-gcloud-llamado-helloapp-login}
 
 Habilitamos la API en gcloud de Artifact Registry APIBusco Repositorios de Artifiact Registry y Creo reporsitorio:  
 Nombre: helloapp-LOGIN  
@@ -1869,7 +1877,7 @@ gcloud config list project
 Este comando es por si nos dan otro project ID en el examen:  
 gcloud config set project PROJECT\_ID
 
-56. # **Descargar una aplicación de ejemplo para subirla al repositorio** {#descargar-una-aplicación-de-ejemplo-para-subirla-al-repositorio}
+57. # **Descargar una aplicación de ejemplo para subirla al repositorio** {#descargar-una-aplicación-de-ejemplo-para-subirla-al-repositorio}
 
     docker pull us-docker.pkg.dev/google-samples/containers/gke/hello-app:1.0
 
@@ -1888,7 +1896,7 @@ gcloud config set project PROJECT\_ID
     echo "FROM us-docker.pkg.dev/google-samples/containers/gke/hello-app:1.0" \> Dockerfile  
     gcloud builds submit     \--tag europe-west1-docker.pkg.dev/LOGIN/helloapp-LOGIN/helloapp-LOGIN:LOGIN .
 
-57. # **Desplegar un servicio en la plataforma serverrless de contenedores.** {#desplegar-un-servicio-en-la-plataforma-serverrless-de-contenedores.}
+58. # **Desplegar un servicio en la plataforma serverrless de contenedores.** {#desplegar-un-servicio-en-la-plataforma-serverrless-de-contenedores.}
 
     Comprobamos que la imagen aparece en el repositorio. Entramos dentro de helloapp-LOGIN pasando por Repositorios, Imágenes de repositorios y por último Resúmenes de helloapp-LOGIN. Vamos a la izquierda y damos a los 3 puntitos: “Implementar con Cloud Run”
 
@@ -1902,7 +1910,7 @@ gcloud config set project PROJECT\_ID
 
     En Detalles del servicio aparecerá helloapp-LOGIN con tick en verde y al lado una url. Le damos y se nos abrirá la web
 
-58. # **Personalizar imagen Nginx, subirla al repositorio y desplegarlo en nube** {#personalizar-imagen-nginx,-subirla-al-repositorio-y-desplegarlo-en-nube}
+59. # **Personalizar imagen Nginx, subirla al repositorio y desplegarlo en nube** {#personalizar-imagen-nginx,-subirla-al-repositorio-y-desplegarlo-en-nube}
 
     mkdir \-p \~/nginx-LOGIN && cd \~/nginx-LOGIN
 
@@ -1927,7 +1935,7 @@ gcloud config set project PROJECT\_ID
     Contenedores, redes y seguridad: Editamos contenedor y en puerto del contenedor ponemos 80  
     Creamos servicio y accedemos a la url, igual que lo que hicimos en helloapp-LOGIN
 
-59. # **Desplegar aplicación contenerizada de Mosquitto** {#desplegar-aplicación-contenerizada-de-mosquitto}
+60. # **Desplegar aplicación contenerizada de Mosquitto** {#desplegar-aplicación-contenerizada-de-mosquitto}
 
     mkdir \~/mosquitto-login && cd \~/mosquitto-login
 
@@ -2007,7 +2015,7 @@ gcloud config set project PROJECT\_ID
 
     SI AHORA TE VAS A LA TERMINAL 1 VERAS: HOLA DESDE LOGIN
 
-60. # **Crear cluster de kubernetes con 3 nodos** {#crear-cluster-de-kubernetes-con-3-nodos}
+61. # **Crear cluster de kubernetes con 3 nodos** {#crear-cluster-de-kubernetes-con-3-nodos}
 
     Habilitamos Kubernetes Engine API
 
@@ -2034,7 +2042,7 @@ gcloud config set project PROJECT\_ID
 
     kubetctl get pods  → Debe salir RUNNING → Comprobar siempre
 
-61. # **Desplegar servicio Nginx en cluster de kubernetes, puerto 80 con balanceador** {#desplegar-servicio-nginx-en-cluster-de-kubernetes,-puerto-80-con-balanceador}
+62. # **Desplegar servicio Nginx en cluster de kubernetes, puerto 80 con balanceador** {#desplegar-servicio-nginx-en-cluster-de-kubernetes,-puerto-80-con-balanceador}
 
     Si no se expone, no se ve en web (Expose \= habilitar servicio)  
     kubectl expose deployment hello-server \--port=80 \--target-port=8080 \--type=LoadBalancer
@@ -2050,7 +2058,7 @@ gcloud config set project PROJECT\_ID
 
     kubectl get services → Nos muestra los servicios con la ip de nginx
 
-62. # **Escalar a 10 réplicas número de pods entre los 3 nodos** {#escalar-a-10-réplicas-número-de-pods-entre-los-3-nodos}
+63. # **Escalar a 10 réplicas número de pods entre los 3 nodos** {#escalar-a-10-réplicas-número-de-pods-entre-los-3-nodos}
 
     kubectl scale deployment nginx \--replicas=10
 
@@ -2058,7 +2066,7 @@ gcloud config set project PROJECT\_ID
 
     kubectl get pods \-o wide
 
-63. # **Ejecutar una aplicación de votación con microservicios y desplegarla** {#ejecutar-una-aplicación-de-votación-con-microservicios-y-desplegarla}
+64. # **Ejecutar una aplicación de votación con microservicios y desplegarla** {#ejecutar-una-aplicación-de-votación-con-microservicios-y-desplegarla}
 
     Abrimos cloudshell:
 
@@ -2108,7 +2116,7 @@ gcloud config set project PROJECT\_ID
 
     
 
-64. # **Ejecutar una aplicación de calcetines con microservicios que usan DBs.** {#ejecutar-una-aplicación-de-calcetines-con-microservicios-que-usan-dbs.}
+65. # **Ejecutar una aplicación de calcetines con microservicios que usan DBs.** {#ejecutar-una-aplicación-de-calcetines-con-microservicios-que-usan-dbs.}
 
     cd .. → Salimos de kubernetes-example-voting-app
 
@@ -2128,7 +2136,7 @@ gcloud config set project PROJECT\_ID
 
     kubectl get svc front-end \-n sock-shop → Sale IP externa para ver la web
 
-65. # **Ejecutar una aplicación de Boutique con microservicios que usan DBs.** {#ejecutar-una-aplicación-de-boutique-con-microservicios-que-usan-dbs.}
+66. # **Ejecutar una aplicación de Boutique con microservicios que usan DBs.** {#ejecutar-una-aplicación-de-boutique-con-microservicios-que-usan-dbs.}
 
     cd .. → Salimos de los calcetines
 
