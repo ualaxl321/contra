@@ -31,7 +31,7 @@ PRÁCTICAS DE ARSO
 
 [**12\. Añadir disco a MV	11**](#añadir-disco-a-mv)
 
-[**13\. RAID 5	12**](#raid-5)
+[**13\. RAID 10	12**](#raid-10)
 
 [**14\. Usuarios, grupos, directorios y permisos	13**](#usuarios,-grupos,-directorios-y-permisos)
 
@@ -464,11 +464,11 @@ lsbbk 🡪 sale disco montado sdb 20Gb (A veces Google lo cambia)
 GCLOUD 🡪 Discos, volumen de 20 🡪 editar 🡪 40gb  
 NOTA: No podemos redimensionar reduciendo, solo aumentando.
 
-13. # **RAID 5** {#raid-5}
+13. # **RAID 10** {#raid-10}
 
 RAID 5 requiere de 3 espejos. RAID 10 requiere de 4 espejos
 
-Con un disco de 40 se necesitan 4 dispositivos, 10, 10, 10 y 10\. Disco particionado
+Con un disco de 40 se necesitan 4 dispositivos, 10, 10, 10 y 10, para RAID 10\. Con disco particionado.
 
 sudo apt install fdisk \-y
 
@@ -2159,8 +2159,8 @@ gcloud config set project PROJECT\_ID
 **PUERTOS FIREWALL:**
 
 - 22: tcp para ssh  
-- 80: tcp para http  
-- 443: tcp para https  
+- 80: tcp para http y (APACHE \= web http)  
+- 443: tcp para https y (APACHE \= web https)  
 - 3389: tcp para rdp  
 - 51820: udp para wireguard  
 - Swarm para los nodos son 2377, 7946 y 4789 (En default ya existen)
