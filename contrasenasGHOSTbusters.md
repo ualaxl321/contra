@@ -112,13 +112,11 @@ EOF
 
 
 
-**ESPERAR 60-90s a que se cree todo y ghost pase de 0/10 a 10/10**
-
-
-
 **Desplegar el stack y verificar el escalado a 10 contenedores**
 
 sudo docker stack deploy --compose-file docker-compose.yml ghoststack
+
+**ESPERAR 60-90s a que se cree todo y ghost pase de 0/10 a 10/10**
 
 sudo docker stack services ghoststack
 
